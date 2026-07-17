@@ -1,0 +1,94 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Background Centering */
+body {
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card Container styling */
+.login-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Title Styling */
+.login-container h2 {
+    margin-bottom: 1.8rem;
+    color: #1f2937;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 1.25rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #4b5563;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Input Fields (Username & Password) */
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+    background-color: #f9fafb;
+}
+
+/* Input Focus state (Aapka favorite color highlight) */
+.form-group input:focus {
+    border-color: #4f46e5;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* Submit/Login Button */
+.login-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+/* Button Hover State */
+.login-btn:hover {
+    background-color: #4338ca;
+}
+
+/* Button Active/Click State */
+.login-btn:active {
+    transform: scale(0.98);
+}
